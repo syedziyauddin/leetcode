@@ -47,8 +47,8 @@ Output: [3,4,6,16,17]
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 11.8 MB (beats 28.36%)  
-**Submitted:** 2026-12-06T20:03:06.469Z  
+**Memory:** 11.8 MB (beats 61.29%)  
+**Submitted:** 2026-12-06T20:01:21.770Z  
 
 ```c
 
